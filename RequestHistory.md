@@ -1,3 +1,3 @@
 - Query : String
-- QueryResult : String
+- QueryResult : XMLString
 - QueryDate : DateTime

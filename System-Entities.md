@@ -1,3 +1,3 @@
-- Venue
-- RequestHistory
-- Recommendation
+- [Venue](https://github.com/Jupre/BugunNeYesem/wiki/Venue)
+- [RequestHistory](https://github.com/Jupre/BugunNeYesem/wiki/RequestHistory)
+- [Recommendation](https://github.com/Jupre/BugunNeYesem/wiki/Recommendation)

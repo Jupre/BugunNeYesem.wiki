@@ -1,0 +1,1 @@
+[Zomato Api Url](https://www.zomato.com/tr/api/documentation#Get-nearby-restaurants)

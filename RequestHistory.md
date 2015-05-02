@@ -1,3 +1,3 @@
-- Query
-- QueryResult
-- QueryDate
+- Query : String
+- QueryResult : String
+- QueryDate : DateTime

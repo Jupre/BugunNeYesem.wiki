@@ -1,3 +1,3 @@
-- VenueId
-- VenueName
-- CreatedDate
+- VenueId : INT
+- VenueName : String
+- CreatedDate : DateTime
